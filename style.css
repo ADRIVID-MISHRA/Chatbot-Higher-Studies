@@ -1,0 +1,13 @@
+/* Scrollbar customization for the chat window */
+#chatWindow::-webkit-scrollbar {
+  width: 6px;
+}
+
+#chatWindow::-webkit-scrollbar-thumb {
+  background-color: rgba(107, 114, 128, 0.5);
+  border-radius: 3px;
+}
+
+#chatWindow::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(75, 85, 99, 0.7);
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GenAI Chatbot</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+  <div class="w-full max-w-md bg-white shadow-lg rounded-2xl flex flex-col h-[80vh]">
+    
+    <!-- Header -->
+    <div class="bg-blue-600 text-white text-lg font-semibold py-3 px-4 rounded-t-2xl">
+      GenAI Chatbot
+    </div>
+
+    <!-- Chat Window -->
+    <div id="chatWindow" class="flex-1 overflow-y-auto p-4 space-y-4"></div>
+
+    <!-- Input Section -->
+    <div class="flex items-center p-3 border-t border-gray-200">
+      <input 
+        id="userInput" 
+        type="text" 
+        placeholder="Type your message..." 
+        class="flex-1 border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+      >
+      <button 
+        id="sendBtn" 
+        class="ml-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium transition">
+        Send
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
